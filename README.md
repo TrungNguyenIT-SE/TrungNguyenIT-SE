@@ -44,16 +44,13 @@ This profile is my space to share the projects, experiments, and learning notes 
 ## ◈ GitHub, in motion
 
 <div align="center">
-  <a href="https://github.com/TrungNguyenIT-SE">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=TrungNguyenIT-SE&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=8B8CFF&icon_color=66E3C4&text_color=C9D1D9" alt="GitHub profile statistics" />
-  </a>
-  <a href="https://github.com/TrungNguyenIT-SE">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrungNguyenIT-SE&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=8B8CFF&text_color=C9D1D9" alt="Most used languages in public repositories" />
-  </a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTrungNguyenIT-SE&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=14B8A6" alt="Public repository count" />
+  <img src="https://img.shields.io/github/followers/TrungNguyenIT-SE?style=for-the-badge&label=FOLLOWERS&color=4F46E5" alt="GitHub follower count" />
   <br />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TrungNguyenIT-SE&theme=tokyonight" alt="GitHub profile activity summary" />
+  <br />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TrungNguyenIT-SE&theme=tokyonight" alt="Most used languages in public repositories" />
   <img src="https://streak-stats.demolab.com?user=TrungNguyenIT-SE&theme=tokyonight&hide_border=true&background=0D1117&ring=8B8CFF&fire=FF9D72&currStreakLabel=66E3C4" alt="GitHub contribution streak" />
-  <br />
-  <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=TrungNguyenIT-SE&bg_color=0D1117&color=C9D1D9&line=8B8CFF&point=66E3C4&area=true&area_color=35305E&hide_border=true" alt="Public GitHub contribution activity graph" />
 </div>
 
 <p align="center"><sub>Live cards reflect public GitHub activity and are rendered by community services; they may occasionally be unavailable.</sub></p>
