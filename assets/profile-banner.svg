@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Trung Nguyen — Software Engineering Student at TDTU</title>
+  <desc id="desc">A luminous midnight-blue profile banner with aurora gradients, orbit lines, and a software engineering motif.</desc>
+  <defs>
+    <linearGradient id="background" x1="70" y1="10" x2="1510" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1D"/>
+      <stop offset=".54" stop-color="#11152F"/>
+      <stop offset="1" stop-color="#17122E"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="114" y1="110" x2="1410" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58F0C8"/>
+      <stop offset=".48" stop-color="#66B7FF"/>
+      <stop offset="1" stop-color="#C08BFF"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="matrix(327 222 -197 290 1314 179)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8A5CF6" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#8A5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="matrix(306 104 -91 268 371 17)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20D8B3" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#20D8B3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#D9E9FF" fill-opacity=".1"/>
+    </pattern>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="430" rx="30" fill="url(#background)"/>
+  <rect width="1600" height="430" rx="30" fill="url(#dots)"/>
+  <rect width="1600" height="430" rx="30" fill="url(#glowA)"/>
+  <rect width="1600" height="430" rx="30" fill="url(#glowB)"/>
+  <path d="M-35 365C194 254 345 415 552 320C747 231 803 385 1027 281C1247 178 1379 275 1630 114" stroke="url(#aurora)" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M-42 391C190 280 356 436 560 342C766 248 822 402 1042 301C1261 201 1405 294 1642 139" stroke="url(#aurora)" stroke-opacity=".09" stroke-width="1"/>
+  <circle cx="1280" cy="93" r="63" stroke="url(#aurora)" stroke-opacity=".28"/>
+  <circle cx="1280" cy="93" r="91" stroke="url(#aurora)" stroke-opacity=".12"/>
+  <circle cx="1280" cy="93" r="7" fill="#76EED1" filter="url(#blur)"/>
+  <circle cx="1280" cy="93" r="4" fill="#B6FFF0"/>
+  <circle cx="1452" cy="252" r="3" fill="#C49AFF"/>
+  <circle cx="1082" cy="105" r="2" fill="#83DDFB"/>
+  <circle cx="1135" cy="365" r="2.5" fill="#6BE5C7"/>
+  <path d="M1118 138l6 6 12-13" stroke="#75E8CF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1100" y="119" width="38" height="38" rx="13" stroke="#75E8CF" stroke-opacity=".35"/>
+  <text x="82" y="84" fill="#9BA9C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING · TDTU</text>
+  <text x="77" y="205" fill="#F6F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-3">TRUNG NGUYEN</text>
+  <rect x="84" y="235" width="91" height="4" rx="2" fill="url(#aurora)"/>
+  <text x="81" y="285" fill="#D8DDF0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500">Ton Duc Thang University</text>
+  <text x="83" y="332" fill="#8B99B6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">Learning by building · Growing one idea at a time</text>
+  <g transform="translate(1320 331)">
+    <rect width="202" height="42" rx="21" fill="#101A2D" stroke="#7896BD" stroke-opacity=".24"/>
+    <circle cx="22" cy="21" r="4" fill="#65E7C8"/>
+    <text x="39" y="26" fill="#B6C4D9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">BUILD · LEARN · REPEAT</text>
+  </g>
+</svg>
