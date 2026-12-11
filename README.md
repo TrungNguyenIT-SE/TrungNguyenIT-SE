@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/profile-banner.gif" alt="Animated editorial cover: Trung Nguyen, Software Engineering student at TDTU" width="100%" />
   <br />
-  <sub>SOFTWARE ENGINEERING ? TON DUC THANG UNIVERSITY</sub>
+  <sub>SOFTWARE ENGINEERING · TON DUC THANG UNIVERSITY</sub>
 </div>
 
 <br />
@@ -12,23 +12,23 @@ I study **Software Engineering at Ton Duc Thang University (TDTU)**.
 
 A recurring question in my projects: **how can software make changes in personal data easier to understand while respecting the people behind that data?**
 
-<sub>Sinh vi?n ng?nh K? thu?t ph?n m?m t?i ??i h?c T?n ??c Th?ng. C?c d? ?n c?a m?nh t?m hi?u c?ch gi?p m?i ng??i hi?u d? li?u quan h? m?t c?ch ri?ng t? v? r? r?ng h?n.</sub>
+<sub>Sinh viên ngành Kỹ thuật phần mềm tại Đại học Tôn Đức Thắng. Các dự án của mình tìm hiểu cách giúp mọi người hiểu dữ liệu quan hệ một cách riêng tư và rõ ràng hơn.</sub>
 
 ## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/TrungNguyenIT-SE/Folmetry"><img src="assets/project-folmetry.svg" alt="Folmetry ? private relationship snapshots" width="100%" /></a>
-      <h3><a href="https://github.com/TrungNguyenIT-SE/Folmetry">Folmetry ?</a></h3>
+      <a href="https://github.com/TrungNguyenIT-SE/Folmetry"><img src="assets/project-folmetry.svg" alt="Folmetry — private relationship snapshots" width="100%" /></a>
+      <h3><a href="https://github.com/TrungNguyenIT-SE/Folmetry">Folmetry ↗</a></h3>
       <p>Cross-device analysis of Instagram relationships. Raw export files are parsed in the browser; confirmed, normalized snapshots can sync across devices.</p>
-      <sub>TypeScript ? Privacy-aware data handling</sub>
+      <sub>TypeScript · Privacy-aware data handling</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/TrungNguyenIT-SE/SOCIAL-CONNECTION-TRACKER"><img src="assets/project-social-tracker.svg" alt="Social Connection Tracker ? compare connection snapshots" width="100%" /></a>
-      <h3><a href="https://github.com/TrungNguyenIT-SE/SOCIAL-CONNECTION-TRACKER">Social Connection Tracker ?</a></h3>
+      <a href="https://github.com/TrungNguyenIT-SE/SOCIAL-CONNECTION-TRACKER"><img src="assets/project-social-tracker.svg" alt="Social Connection Tracker — compare connection snapshots" width="100%" /></a>
+      <h3><a href="https://github.com/TrungNguyenIT-SE/SOCIAL-CONNECTION-TRACKER">Social Connection Tracker ↗</a></h3>
       <p>A privacy-first Chrome extension that compares Facebook friend-list snapshots and highlights new or removed connections, without reading passwords, cookies, or messages.</p>
-      <sub>TypeScript ? Chrome extension ? Snapshot comparison</sub>
+      <sub>TypeScript · Chrome extension · Snapshot comparison</sub>
     </td>
   </tr>
 </table>
@@ -65,7 +65,7 @@ A recurring question in my projects: **how can software make changes in personal
     </tr>
   </table>
   <br />
-  <a href="https://github.com/TrungNguyenIT-SE?tab=repositories">Explore all repositories ?</a>
+  <a href="https://github.com/TrungNguyenIT-SE?tab=repositories">Explore all repositories ↗</a>
 </div>
 
 <br />
